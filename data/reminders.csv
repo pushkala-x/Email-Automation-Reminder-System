@@ -1,0 +1,3 @@
+id,contact_id,template_name,scheduled_time,status
+1,1,meeting_reminder,2026-05-09 18:00:00,scheduled
+2,2,payment_due,2026-05-10 10:00:00,scheduled
